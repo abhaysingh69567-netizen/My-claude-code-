@@ -3,8 +3,8 @@ on: [push]
 jobs:
  run-script:
   runs-on: ubuntu-latest
-steps:
- - name: Checkout code
- - uses: actions/checkout@v4
- - name: run script
- - run: echo "Running script"
+   steps:
+    - name: Checkout code
+    - uses: actions/checkout@v4
+    - name: run script
+    - run: echo "Running script"
