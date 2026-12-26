@@ -1,9 +1,6 @@
-
 name: Run Script
-
 on:
   push:
-
 jobs:
   build:
     runs-on: ubuntu-latest
