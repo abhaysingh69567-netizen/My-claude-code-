@@ -1,18 +1,22 @@
+
 name: Run Script
+
 on:
   push:
+
 jobs:
   build:
     runs-on: ubuntu-latest
-env:
-GEMINI_API_KEY:
- ${{secrets.GEMINI_API_KEY}}
+
     steps:
       - name: Checkout Code
         uses: actions/checkout@v4
 
       - name: Run Script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           chmod +x script.sh
           ./script.sh
+          
           
